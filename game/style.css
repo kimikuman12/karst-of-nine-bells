@@ -1,0 +1,4 @@
+body { margin: 0; background: #0b101e; color: #cfe3ff; font-family: "DejaVu Sans Mono", monospace; }
+main { max-width: 1280px; margin: 0 auto; padding: 12px; }
+canvas { width: 100%; height: auto; display: block; border: 2px solid #ffd76a; background: #101a33; }
+p { text-align: center; font-size: 14px; }
